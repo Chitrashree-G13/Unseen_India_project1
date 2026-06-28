@@ -1,0 +1,21 @@
+[
+  { "name": "Agumbe Rainforest", "category": "Forest", "state": "Karnataka", "district_or_region": "Someshwara Wildlife belt", "description": "Misty rainforest with king cobra habitat, sunset points, and moss-laced trails.", "best_season": "Monsoon–Winter", "visual_url": "images/agumbe1.jpg" },
+  { "name": "Silent Valley", "category": "Forest", "state": "Kerala", "district_or_region": "Palakkad", "description": "Untamed evergreen forest with Nilgiri endemics and quiet, primeval canopies.", "best_season": "Winter", "visual_url": "images/Silent valley.jpg" },
+  { "name": "Bhimgad Forest", "category": "Forest", "state": "Karnataka", "district_or_region": "Belagavi", "description": "Karst caves, waterfall-fed valleys, and rare bat colonies in Western Ghats.", "best_season": "Post-monsoon", "visual_url": "images/Bhimgad.jpg" },
+  { "name": "Gurez Valley", "category": "Forest", "state": "Jammu & Kashmir", "district_or_region": "Bandipora", "description": "Fir-lined slopes and the Kishanganga slicing through remote, alpine villages.", "best_season": "Summer", "visual_url": "images/gurezz1.jpg" },
+
+  { "name": "Loktak Lake", "category": "Lake", "state": "Manipur", "district_or_region": "Bishnupur", "description": "Floating phumdis drift over a surreal freshwater expanse; home to Keibul Lamjao.", "best_season": "Winter", "visual_url": "images/lotkak1.jpg" },
+  { "name": "Karoh Lake", "category": "Lake", "state": "Himachal Pradesh", "district_or_region": "Sirmaur", "description": "Quiet hill lake fringed by cedar, off traditional tourist circuits.", "best_season": "Winter", "visual_url": "images/karoh lake.jpg" },
+  { "name": "Tso Moriri (eastern reaches)", "category": "Lake", "state": "Ladakh", "district_or_region": "Changthang Plateau", "description": "High-altitude cobalt waters with wind-swept grasslands and migratory birds.", "best_season": "images/Summer", "visual_url": "tso.jpeg" },
+  { "name": "Tam Dil", "category": "Lake", "state": "Mizoram", "district_or_region": "Aizawl region", "description": "Secluded reservoir lake cupped by emerald hills and bamboo thickets.", "best_season": "Winter", "visual_url": "images/tam dil.jpg" },
+
+  { "name": "Mawlynnong", "category": "Village", "state": "Meghalaya", "district_or_region": "East Khasi Hills", "description": "Living root bridges and immaculate lanes in misty Khasi country.", "best_season": "Monsoon–Winter", "visual_url": "images/mawlynnong.jpg" },
+  { "name": "Damro", "category": "Village", "state": "Arunachal Pradesh", "district_or_region": "Upper Siang", "description": "Wooden bridges, terraced fields, and pastoral calm along the Siang.", "best_season": "Winter", "visual_url": "images/damro1.jpg" },
+  { "name": "Kila Raipur", "category": "Village", "state": "Punjab", "district_or_region": "Ludhiana", "description": "Rural sports heritage with bullock-cart races and agrarian culture.", "best_season": "Winter", "visual_url": "images/kila.jpg" },
+  { "name": "Sawleng (near Laitlum)", "category": "Village", "state": "Meghalaya", "district_or_region": "East Khasi Hills", "description": "Clifftop meadows overlooking the “Grand Canyon of the East”.", "best_season": "Winter", "visual_url": "images/sawleng.jpg" },
+
+  { "name": "Martand Sun Temple", "category": "Temple", "state": "Jammu & Kashmir", "district_or_region": "Anantnag", "description": "Majestic Sun temple ruins open to sky, stone colonnades, and history in the wind.", "best_season": "Summer", "visual_url": "images/martand-sun-temple.jpg" },
+  { "name": "Kiradu Temples", "category": "Temple", "state": "Rajasthan", "district_or_region": "Barmer", "description": "Desert-sculpted sandstone shrines with hauntingly intricate carvings.", "best_season": "Winter", "visual_url": "images/kiradu.jpg" },
+  { "name": "Maluti Temples", "category": "Temple", "state": "Jharkhand", "district_or_region": "Dumka", "description": "Terracotta temple cluster telling forgotten royal folklores.", "best_season": "Winter", "visual_url": "images/maluti.jpg" },
+  { "name": "Padmanabhapuram complex shrines", "category": "Temple", "state": "Tamil Nadu", "district_or_region": "Kanniyakumari", "description": "Wood-carved courtyards, hidden shrines, and Travancore-era artistry.", "best_season": "Winter", "visual_url": "images/padmanabhapuram.jpg" }
+]
